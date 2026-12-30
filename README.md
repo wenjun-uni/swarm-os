@@ -2,7 +2,7 @@
 
 ![Swarm OS](showcase/cover.svg)
 
-[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/swarm-os/actions/workflows/checks.yml) · **[在线演示](https://wenjun-uni.github.io/wenjun-uni/demo/swarm-os/)** · [发布版本](https://github.com/wenjun-uni/swarm-os/releases)
+[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/swarm-os/actions/workflows/checks.yml) · **[在线演示](https://wenjun-uni-projects.wenjunzeng.chatgpt.site/demo/swarm-os/)** · [发布版本](https://github.com/wenjun-uni/swarm-os/releases)
 
 在一张面板上查看模拟智能体的协作关系、任务进度、吞吐量和活动日志。可以发起一条演示任务，再沿着拓扑图追踪每个节点的职责与负载。界面采用 React、Tailwind CSS 和 Lucide，字体从项目依赖中加载。
 

@@ -2,7 +2,7 @@
 
 ![Swarm OS](showcase/cover.svg)
 
-[简体中文](README.md) · [Architecture & roadmap · 中文](DEVELOPMENT.md) · [Checks](https://github.com/wenjun-uni/swarm-os/actions/workflows/checks.yml) · **[Try it online](https://wenjun-uni.github.io/wenjun-uni/demo/swarm-os/)** · [Releases](https://github.com/wenjun-uni/swarm-os/releases)
+[简体中文](README.md) · [Architecture & roadmap · 中文](DEVELOPMENT.md) · [Checks](https://github.com/wenjun-uni/swarm-os/actions/workflows/checks.yml) · **[Try it online](https://wenjun-uni-projects.wenjunzeng.chatgpt.site/demo/swarm-os/)** · [Releases](https://github.com/wenjun-uni/swarm-os/releases)
 
 Follow a simulated mission across a network of agents. Explore the topology, inspect individual roles and compare throughput over different time windows. All events and metrics come from the front end.
 
