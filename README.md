@@ -1,6 +1,12 @@
 # SWARM OS · 多智能体监控台
 
+![Swarm OS](showcase/cover.svg)
+
+[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/swarm-os/actions/workflows/checks.yml) · **[在线演示](https://wenjun-uni.github.io/wenjun-uni/demo/swarm-os/)** · [发布版本](https://github.com/wenjun-uni/swarm-os/releases)
+
 在一张面板上查看模拟智能体的协作关系、任务进度、吞吐量和活动日志。可以发起一条演示任务，再沿着拓扑图追踪每个节点的职责与负载。界面采用 React、Tailwind CSS 和 Lucide，字体从项目依赖中加载。
+
+![Swarm OS · 示例画面](showcase/preview.png)
 
 ## 本地运行
 
@@ -32,3 +38,11 @@ npm run preview -- --host 127.0.0.1
 ## 使用范围
 
 节点、任务和指标是前端模拟数据，定义在 `src/data.js`。新建的任务只在当前页面会话中保留，刷新会恢复初始状态。页面不连接模型服务或真实计算集群。
+
+## 相关项目
+
+[AXIOM](https://github.com/wenjun-uni/axiom-local) · [Learn by Building](https://github.com/wenjun-uni/learn-by-building) · [作品目录](https://github.com/wenjun-uni/wenjun-uni)
+
+## 许可范围
+
+本项目的原创代码采用 [MIT 许可](LICENSE)。上游代码、第三方数据、素材和商标分别遵循原有条款。
